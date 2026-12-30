@@ -4,7 +4,7 @@
  * @return {string}
  */
 var kthDistinct = function(arr, k) {
-    let res=arr.filter((e)=>{
+     let res=arr.filter((e)=>{
         return arr.indexOf(e)===arr.lastIndexOf(e)
     })
    
